@@ -1,0 +1,7 @@
+flask
+python-dotenv
+langchain-ollama
+langchain-core
+langchain-chroma
+langchain-openai
+pandas
